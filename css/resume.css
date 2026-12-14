@@ -1,0 +1,27 @@
+/* Content from the professional resume, using the existing site layout. */
+.resume-details {
+  margin: 8px 0 20px;
+  padding-left: 20px;
+  font-size: 0.92em;
+}
+
+.resume-details li {
+  margin-bottom: 8px;
+}
+
+.start-page .title-block .sp-subtitle {
+  font-size: clamp(18px, 3vw, 25px);
+  margin: 16px 0;
+}
+
+.title-block .btn {
+  margin: 8px 4px;
+}
+
+.info-list .value {
+  overflow-wrap: anywhere;
+}
+
+.header-titles h4 {
+  padding: 0 12px;
+}
